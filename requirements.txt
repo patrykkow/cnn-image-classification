@@ -1,0 +1,8 @@
+# TensorFlow 2.16+ is required: CNN_zlozony.py imports from keras.src, which exists in Keras 3.
+tensorflow>=2.16
+matplotlib
+numpy
+# ImageDataGenerator needs SciPy for rotation/zoom, and load_img needs Pillow.
+scipy
+pillow
+requests

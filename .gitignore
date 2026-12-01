@@ -1,0 +1,23 @@
+# Kaggle API token: personal, never commit it
+kaggle.json
+
+# Downloaded datasets and trained models
+human-and-non-human/
+melanoma_cancer_dataset/
+dataset.zip
+models/
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
