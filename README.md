@@ -58,3 +58,8 @@ pip install -r requirements.txt
    - `7`–`10` test the same four models on the test sets
 
 Trained models are not included, so train them before testing. Dataset paths in the training scripts use Windows separators. Code comments, docstrings and console messages are in Polish.
+
+## Author
+
+Patryk Kowalczyk, MSc in Artificial Intelligence and Machine Learning, WSB Merito University Wrocław.
+[LinkedIn](https://www.linkedin.com/in/patryk-kowalczyk-it/) · [Behance](https://www.behance.net/patrykdesign) · [GitHub](https://github.com/patrykkow)
