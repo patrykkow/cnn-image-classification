@@ -22,7 +22,7 @@ def modelUczacyMobilenetCancer():
     """
     mk.make()
     # Parametry
-    dataset_dir = 'melanoma_cancer_dataset\\train'  # folder zawierający katalogi z danymi trenigpwymi'
+    dataset_dir = 'melanoma_cancer_dataset/train'  # folder zawierający katalogi z danymi treningowymi
     img_height, img_width = 224, 224  # 224 zalecany rozmiar dla MobileNetV2
     batch_size = 16
     epochs = 10

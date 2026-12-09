@@ -20,7 +20,7 @@ def modelUczacyMobilenet():
        """
     mk.make()
     # Parametry
-    dataset_dir = 'human-and-non-human\\training_set\\training_set'
+    dataset_dir = 'human-and-non-human/training_set/training_set'
     img_height, img_width = 224, 224  # MobileNetV2 wymaga min. 96x96, zalecane 224x224
     batch_size = 32
     epochs = 10

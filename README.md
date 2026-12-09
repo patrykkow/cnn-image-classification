@@ -57,7 +57,7 @@ pip install -r requirements.txt
    - `3`–`6` train the simple CNN, the deeper CNN, MobileNetV2 and the melanoma model (saved to `models/`)
    - `7`–`10` test the same four models on the test sets
 
-Trained models are not included, so train them before testing. Dataset paths in the training scripts use Windows separators. Code comments, docstrings and console messages are in Polish.
+Trained models are not included, so train them before testing. Code comments, docstrings and console messages are in Polish.
 
 ## Author
 

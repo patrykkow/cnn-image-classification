@@ -22,7 +22,7 @@ def modelUczacyCNNZlozony():
     """
     mk.make()
     # Ustawienie podstawowych parametrów
-    dataset_dir = 'human-and-non-human\\training_set\\training_set'    # główny folder z podfolderami 'humans' i 'non-humans'
+    dataset_dir = 'human-and-non-human/training_set/training_set'    # główny folder z podfolderami 'humans' i 'non-humans'
     img_height = 150           # wysokość obrazu wejściowego
     img_width = 150            # szerokość obrazu wejściowego
     batch_size = 32            # rozmiar batchu (liczba obrazów na partię)
